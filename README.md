@@ -81,3 +81,10 @@ Send a message through either platform with your offer, audience, and goal, and 
 ---
 
 *Taiyi AI Studio — practical AI services for lead generation and content.*
+
+
+## Custom AI Services — Free Page Teardown
+
+Taiyi AI Studio builds custom AI-assisted services for small businesses, creators, and service providers: lead-generation copy, one-page lead capture websites, simple automation, presentations, UGC video concepts, transcription, and data reports — tailored to your offer, audience, and goal.
+
+**Want a free teardown?** DM **"PAGE"** on X to [@taiyiluo3](https://x.com/taiyiluo3) with a link to your page or offer, and we will reply with a short, practical breakdown: what is working, what may be losing enquiries, and the first fixes we would make. No spam, no mass messages, and no obligation — just a clear next step if you want help implementing it.
